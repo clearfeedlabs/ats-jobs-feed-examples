@@ -16,7 +16,7 @@ Start with one known board and a low `maxItems`. A tested official-API input fro
 }
 ```
 
-That run returned 2 of 196 open jobs (descriptions off). The [published sample](https://clearfeedlabs.com/samples/ats-jobs-feed/) is those two rows. Other safe first inputs used in public examples include `https://jobs.lever.co/spotify` and `https://jobs.ashbyhq.com/ramp`.
+That run returned 2 of 196 open jobs (descriptions off). The [published sample](https://clearfeedlabs.com/samples/ats-jobs-feed/) is those two rows. Other safe first inputs used in public examples include `https://jobs.lever.co/palantir` and `https://jobs.ashbyhq.com/ramp`.
 
 1. Open the [Actor on Apify](https://apify.com/clearfeedlabs/ats-jobs-feed) and add one known board (`greenhouse:airbnb` or a jobs URL). Set `maxItems` to 2–10.
 2. Run it. If you passed nothing, current builds succeed with a message telling you how to add companies — that is not a failed run.
